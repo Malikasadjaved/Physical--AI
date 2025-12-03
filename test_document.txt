@@ -1,0 +1,1 @@
+This is a test document for our RAG chatbot. It contains some sample information that will be parsed and chunked. We will use this to verify the ingestion process.

@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.better-auth.com)",
+      "Bash(powershell -Command:*)",
+      "Bash(python -m venv:*)",
+      "Bash(source apps/api/.venv/bin/activate)",
+      "Bash(pip install:*)",
+      "Bash(deactivate:*)",
+      "WebSearch",
+      "Bash(npm install)",
+      "Bash(npm run start)",
+      "Bash(npm run build)",
+      "Bash(npm run deploy)",
+      "Bash(git checkout:*)",
+      "Bash(GIT_USER=\"malikasadjaved\" npm run deploy:*)",
+      "Bash(apps/api/.venv/Scripts/activate:*)",
+      "Bash(uvicorn:*)",
+      "Bash(.:*)",
+      "Bash(npm run start:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(tasklist:*)",
+      "mcp__context7__get-library-docs",
+      "Bash(pip show fastapi pydantic)",
+      "mcp__context7__resolve-library-id",
+      "Bash(pip uninstall:*)",
+      "Bash(node:*)",
+      "Bash(mkdir:*)",
+      "Bash(apps/chatbot_backend/.venv/Scripts/activate:*)",
+      "Bash(yes:*)",
+      "Bash(npm run swizzle:*)",
+      "Bash(taskkill:*)",
+      "Bash(\"D:/new project/copy/Hackathone_Book/apps/chatbot_backend/.venv/Scripts/python.exe\" -m uvicorn:*)",
+      "Bash(\"D:/new project/copy/Hackathone_Book/apps/chatbot_backend/.venv/Scripts/pip.exe\" install:*)",
+      "Bash(git restore:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,71 @@
+# General ignores
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node.js/JavaScript/TypeScript ignores (for Docusaurus)
+node_modules/
+dist/
+build/
+*.log
+.env*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+.npm/
+.yarn/
+tmp/
+
+# Python ignores (for FastAPI, ROS 2)
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.tox/
+.env
+
+# C++ ignores (for ROS 2 components)
+build/
+bin/
+obj/
+out/
+*.o
+*.so
+*.a
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.ilk
+*.suo
+*.user
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install/
+log/
+.cache/
+
+# ROS 2 specific ignores
+install/
+log/
+build/
+.ros/
+.catkin_tools/
+.cxx/
+
+# Generated files
+data/generated/
