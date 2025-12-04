@@ -34,7 +34,19 @@
       "Bash(\"D:/new project/copy/Hackathone_Book/apps/chatbot_backend/.venv/Scripts/python.exe\" -m uvicorn:*)",
       "Bash(\"D:/new project/copy/Hackathone_Book/apps/chatbot_backend/.venv/Scripts/pip.exe\" install:*)",
       "Bash(git restore:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nBackup before implementing translate-your-site feature.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git push)",
+      "Bash(\"D:/new project/copy/Hackathone_Book/apps/chatbot_backend/.venv/Scripts/python.exe\":*)",
+      "Bash(npm run serve)",
+      "Bash(rm:*)",
+      "Bash(D:\\new project\\copy\\Hackathone_Book\\apps\\chatbot_backend\\.venv\\Scripts\\activate:*)",
+      "Bash(source:*)",
+      "Bash(D:/new project/copy/Hackathone_Book/apps/chatbot_backend/.venv/Scripts/python.exe -m uvicorn:*)",
+      "Bash(npm install:*)",
+      "Bash(ls:*)",
+      "Bash(pwsh:*)",
+      "Bash(git fetch:*)"
     ],
     "deny": [],
     "ask": []
