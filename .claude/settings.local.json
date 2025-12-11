@@ -61,7 +61,17 @@
       "Bash(git commit -m \"Update frontend: remove auth, update chatbot widget, improve design\n\n- Remove all authentication-related code and components\n- Update ChatbotWidget.js with correct API endpoints\n- Simplify Root.js by removing SessionProvider\n- Update dependencies to remove auth-related packages\n- Prepare for new chatbot design implementation\")",
       "Bash(git add .gitignore)",
       "Bash(git commit --amend --no-edit)",
-      "Bash(git commit -m \"Update submodule reference and finalize project structure\n\n- Update apps/textbook submodule to latest changes\n- Remove authentication system completely\n- Add backend API with chatbot functionality\n- Ensure .env files are excluded from commits\")"
+      "Bash(git commit -m \"Update submodule reference and finalize project structure\n\n- Update apps/textbook submodule to latest changes\n- Remove authentication system completely\n- Add backend API with chatbot functionality\n- Ensure .env files are excluded from commits\")",
+      "Bash(git push -u origin 001-better-auth-chatbot)",
+      "Bash(.specify/scripts/powershell/create-new-feature.ps1 -Json \" change the frontend and design of the chatbot  chat box to new style\" --json --number 1 --short-name \"chatbot-design\" \"change the frontend and design of the chatbot chat box to new style\")",
+      "SlashCommand(/sp.plan)",
+      "Bash(.specify/scripts/powershell/setup-plan.ps1 -Json)",
+      "SlashCommand(/sp.tasks)",
+      "Bash(.specify/scripts/powershell/check-prerequisites.ps1 -Json)",
+      "Bash(curl -s http://localhost:3000/Hackathone_Book/)",
+      "Bash(curl -s -X POST http://localhost:8001/chat -H \"Content-Type: application/json\" -d \"{\"\"query\"\":\"\"What is this book about?\"\"}\")",
+      "Bash(git commit -m \"Update ChatbotWidget with modern design and styling\n- Implement new CSS styling with blue/green color scheme for user/bot messages\n- Add typing indicators with animations\n- Add relative timestamps to messages\n- Implement responsive design for mobile/tablet/desktop\n- Maintain all existing functionality while improving UI/UX\n- Add backup of original file for reference\")",
+      "Bash(git add apps/textbook)"
     ],
     "deny": [],
     "ask": []
