@@ -69,3 +69,7 @@ build/
 
 # Generated files
 data/generated/
+.env
+*.env
+.env.*
+.env

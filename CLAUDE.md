@@ -208,3 +208,24 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Testing Instructions
+
+### Backend Python Tests
+To run all backend unit and integration tests, navigate to the `apps/chatbot_backend` directory and execute:
+```bash
+pip install pytest pytest-asyncio
+pytest tests/
+```
+
+### Frontend End-to-End Tests
+End-to-end tests for the frontend authentication flow are located in `apps/textbook/tests/e2e/auth.spec.js`. These tests are written using Cypress (or a similar framework).
+
+To run these tests, you would typically need to install the respective testing framework (e.g., Cypress) and then run its test command. For example, with Cypress:
+```bash
+# Navigate to apps/textbook
+npm install cypress --save-dev
+npx cypress open
+```
+Follow the on-screen instructions to run the tests.
+
