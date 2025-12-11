@@ -71,7 +71,8 @@
       "Bash(curl -s http://localhost:3000/Hackathone_Book/)",
       "Bash(curl -s -X POST http://localhost:8001/chat -H \"Content-Type: application/json\" -d \"{\"\"query\"\":\"\"What is this book about?\"\"}\")",
       "Bash(git commit -m \"Update ChatbotWidget with modern design and styling\n- Implement new CSS styling with blue/green color scheme for user/bot messages\n- Add typing indicators with animations\n- Add relative timestamps to messages\n- Implement responsive design for mobile/tablet/desktop\n- Maintain all existing functionality while improving UI/UX\n- Add backup of original file for reference\")",
-      "Bash(git add apps/textbook)"
+      "Bash(git add apps/textbook)",
+      "Bash(git remote set-url origin https://github.com/Malikasadjaved/Physical--AI.git)"
     ],
     "deny": [],
     "ask": []
