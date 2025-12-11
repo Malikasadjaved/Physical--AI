@@ -56,7 +56,12 @@
       "Bash(git remote add origin https://github.com/Malikasadjaved/Physical--AI.git)",
       "Bash(git add .)",
       "Bash(del nul)",
-      "Bash(git add --all)"
+      "Bash(git add --all)",
+      "Bash(git commit -m \"Add backend API, chatbot functionality, and remove authentication system\n\n- Implement FastAPI backend with authentication endpoints\n- Add chatbot functionality with RAG capabilities\n- Remove all authentication-related components from frontend\n- Update frontend to work without authentication\n- Add project specifications and documentation\n- Ensure .env files are properly excluded from commit\")",
+      "Bash(git commit -m \"Update frontend: remove auth, update chatbot widget, improve design\n\n- Remove all authentication-related code and components\n- Update ChatbotWidget.js with correct API endpoints\n- Simplify Root.js by removing SessionProvider\n- Update dependencies to remove auth-related packages\n- Prepare for new chatbot design implementation\")",
+      "Bash(git add .gitignore)",
+      "Bash(git commit --amend --no-edit)",
+      "Bash(git commit -m \"Update submodule reference and finalize project structure\n\n- Update apps/textbook submodule to latest changes\n- Remove authentication system completely\n- Add backend API with chatbot functionality\n- Ensure .env files are excluded from commits\")"
     ],
     "deny": [],
     "ask": []
