@@ -1,0 +1,3 @@
+module.exports=[85403,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(84843);a.n(d("[project]/betterauth-sso/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},63316,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(84843);a.n(d("[project]/betterauth-sso/node_modules/next/dist/client/components/builtin/global-error.js"))},79487,a=>{"use strict";a.i(85403);var b=a.i(63316);a.n(b)}];
+
+//# sourceMappingURL=5841a_next_dist_client_components_builtin_global-error_7c4414d0.js.map

@@ -1,0 +1,38 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/betterauth-sso_13443caf._.js",
+        "server/edge/chunks/node_modules_@opentelemetry_api_build_esm_4557a825._.js",
+        "server/edge/chunks/5841a_zod_v3_5ccd1376._.js",
+        "server/edge/chunks/5841a_arctic_dist_ff134c55._.js",
+        "server/edge/chunks/5841a_kysely_dist_esm_4e7eabb1._.js",
+        "server/edge/chunks/5841a_better-auth_dist_index_1d91a910.js",
+        "server/edge/chunks/5841a_@neondatabase_serverless_820707fa._.js",
+        "server/edge/chunks/5841a_ec0aad78._.js",
+        "server/edge/chunks/[root-of-the-server]__f1de8362._.js",
+        "server/edge/chunks/turbopack-betterauth-sso_edge-wrapper_655c5ba3.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/((?!api|_next/static|_next/image|favicon.ico).*){(\\\\.json)}?",
+          "originalSource": "/((?!api|_next/static|_next/image|favicon.ico).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "XW5FT4k+FMs+OZUhhmC3ah3pCwbvoLTQ1VDJC4Ts9Uc=",
+        "__NEXT_PREVIEW_MODE_ID": "878bcd14e207c830ec8e1f96fb2f6da2",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "f9f1cf826d687c3cb7c8de1dd69d8dbd7bf17efb14b1e76accdc527d09bd7596",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "4bc6908ac334f2b457cd07519e9a60febf2a6587b7bafe2ba20fe901747d483c"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

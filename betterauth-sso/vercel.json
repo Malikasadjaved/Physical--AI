@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "framework": "nextjs",
+  "env": {
+    "BETTER_AUTH_SECRET": "sShhyO7yb4HHh9WFi1viwGVubajtyFIVjYSCO66vNhw=",
+    "BETTER_AUTH_URL": "https://betterauth-jod3hpvvw-asad-javeds-projects-b72c68a7.vercel.app",
+    "POSTGRES_URL": "postgresql://neondb_owner:npg_JR5H2TAfdeaj@ep-lingering-breeze-ab3je8jz-pooler.eu-west-2.aws.neon.tech/neondb?sslmode=require"
+  }
+}

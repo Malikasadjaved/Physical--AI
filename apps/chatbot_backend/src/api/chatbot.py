@@ -1,8 +1,9 @@
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel
+from typing import Optional
 import logging
 
-from ..auth.dependencies import get_current_active_user
+from ..auth.dependencies import get_current_active_user, get_optional_user
 from ..auth.models import UserInDB
 from ..services import get_rag_service
 
@@ -12,10 +13,23 @@ chatbot_router = APIRouter(prefix="/chatbot", tags=["chatbot"])
 
 
 class ChatbotInteraction(BaseModel):
-    message: str
-    conversationId: str | None = None
-    selectedText: str | None = None  # User-selected text from the page
-    language: str = "en"  # Language code (en, ur, etc.)
+    # Support both 'message' and 'query' field names for compatibility
+    message: Optional[str] = None
+    query: Optional[str] = None
+    conversationId: Optional[str] = None
+    selectedText: Optional[str] = None  # camelCase format
+    selected_text: Optional[str] = None  # snake_case format from frontend
+    language: str = "en"
+
+    @property
+    def user_query(self) -> str:
+        """Get the query text, supporting both field names"""
+        return self.query or self.message or ""
+
+    @property
+    def user_selected_text(self) -> Optional[str]:
+        """Get selected text, supporting both field names"""
+        return self.selected_text or self.selectedText
 
 
 @chatbot_router.post("/interact")
@@ -24,10 +38,13 @@ async def interact_with_chatbot(
     current_user: UserInDB = Depends(get_current_active_user),
 ):
     """Authenticated chatbot endpoint with RAG"""
+    query_text = interaction.user_query
+    selected_text = interaction.user_selected_text
+
     logger.info(f"Chatbot interaction by {current_user.email} (ID: {current_user.betterAuthId})")
-    logger.info(f"Query: {interaction.message}")
-    if interaction.selectedText:
-        logger.info(f"Selected text: {interaction.selectedText[:100]}...")
+    logger.info(f"Query: {query_text}")
+    if selected_text:
+        logger.info(f"Selected text: {selected_text[:100]}...")
 
     try:
         # Get RAG service
@@ -35,8 +52,8 @@ async def interact_with_chatbot(
 
         # Answer the query using RAG
         result = rag_service.answer_query(
-            user_query=interaction.message,
-            selected_text=interaction.selectedText,
+            user_query=query_text,
+            selected_text=selected_text,
             language=interaction.language
         )
 
@@ -59,9 +76,12 @@ async def interact_with_chatbot(
 @chatbot_router.post("/interact-public")
 async def interact_with_chatbot_public(interaction: ChatbotInteraction):
     """Public endpoint for testing without authentication with RAG"""
-    logger.info(f"Public chatbot interaction: {interaction.message}")
-    if interaction.selectedText:
-        logger.info(f"Selected text: {interaction.selectedText[:100]}...")
+    query_text = interaction.user_query
+    selected_text = interaction.user_selected_text
+
+    logger.info(f"Public chatbot interaction: {query_text}")
+    if selected_text:
+        logger.info(f"Selected text: {selected_text[:100]}...")
 
     try:
         # Get RAG service
@@ -69,8 +89,8 @@ async def interact_with_chatbot_public(interaction: ChatbotInteraction):
 
         # Answer the query using RAG
         result = rag_service.answer_query(
-            user_query=interaction.message,
-            selected_text=interaction.selectedText,
+            user_query=query_text,
+            selected_text=selected_text,
             language=interaction.language
         )
 

@@ -1,0 +1,31 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/betterauth-sso_edge-wrapper_363261a0.js",
+        "server/edge/chunks/[root-of-the-server]__6912d0e9._.js",
+        "server/edge/chunks/turbopack-betterauth-sso_edge-wrapper_f2cc5c7f.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/((?!api|_next/static|_next/image|favicon.ico).*){(\\\\.json)}?",
+          "originalSource": "/((?!api|_next/static|_next/image|favicon.ico).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "nkGNkz1S6RRYaW9Pn5JCZ",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "oZJ+/VYUk4/kX404nEiCqNRTBBLPmpBTumL3jMNFcEE=",
+        "__NEXT_PREVIEW_MODE_ID": "b55bfaedb82d48d4ec3acb8bc83a3ebe",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "703176c2ef407761456cdaa6d8042379372e0f11f38c026322bf1cac52dcb57c",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "ac9031960a15cfc8ba6c7cbbedf3e582eca9ba028a84a4209a9d0436df2cddc8"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

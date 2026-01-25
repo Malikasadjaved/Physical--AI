@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/auth/[...all]/route": "/api/auth/[...all]",
+  "/api/auth/oauth2/authorize/route": "/api/auth/oauth2/authorize",
+  "/api/auth/oauth2/token/route": "/api/auth/oauth2/token",
+  "/api/auth/oauth2/userinfo/route": "/api/auth/oauth2/userinfo",
+  "/auth/sign-in/page": "/auth/sign-in",
+  "/auth/sign-up/page": "/auth/sign-up",
+  "/dashboard/page": "/dashboard",
+  "/page": "/"
+}

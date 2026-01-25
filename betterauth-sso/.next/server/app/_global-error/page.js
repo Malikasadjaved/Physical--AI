@@ -1,0 +1,10 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_global-error/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__4dbaf267._.js")
+R.c("server/chunks/ssr/5841a_next_dist_b9433e50._.js")
+R.c("server/chunks/ssr/5841a_next_dist_72d72ccf._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__f9131efe._.js")
+R.c("server/chunks/ssr/5841a_next_dist_d716eefa._.js")
+R.c("server/chunks/ssr/_d4f84604._.js")
+R.c("server/chunks/ssr/betterauth-sso__next-internal_server_app__global-error_page_actions_8a1f671e.js")
+R.m(81489)
+module.exports=R.m(81489).exports

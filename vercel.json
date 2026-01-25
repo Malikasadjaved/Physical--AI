@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "framework": "docusaurus",
+  "settings": {
+    "nodeVersion": "18.x"
+  },
+  "builds": [
+    {
+      "src": "apps/textbook/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "build"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "apps/textbook/build/$1"
+    }
+  ]
+}

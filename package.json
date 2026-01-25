@@ -1,0 +1,29 @@
+{
+  "name": "hackathone-book-monorepo",
+  "version": "1.0.0",
+  "description": "A monorepo containing the Autonomous Humanoid Textbook with chatbot functionality",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:textbook\" \"npm run dev:backend\"",
+    "dev:textbook": "cd apps/textbook && npm run start",
+    "dev:backend": "cd apps/chatbot_backend && python -m uvicorn main:app --host 0.0.0.0 --port 8001 --reload",
+    "build": "cd apps/textbook && npm run build",
+    "start": "cd apps/textbook && npm run serve",
+    "install:all": "npm install && cd apps/textbook && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "docusaurus",
+    "chatbot",
+    "textbook",
+    "robotics",
+    "ai"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
